@@ -228,6 +228,8 @@ export async function GET(req: NextRequest) {
           chats: chats.map((chat: any) => ({
             id: chat.id,
             is_group: chat.is_group,
+            name: chat.name || null,
+            description: chat.description || null,
             group_id: chat.group_id,
             match_id: chat.match_id,
             created_by: chat.created_by,
@@ -564,6 +566,35 @@ export async function GET(req: NextRequest) {
 
       if (housingApplications && housingApplications.length > 0) {
         exportData.housing_applications = housingApplications
+      }
+
+      // 24. Tour bookings / housing viewings (GDPR Art. 15 — contact details, notes,
+      //     special_requests, and scheduled_for are personal data authored by the user)
+      const adminForViewings = createAdminClient()
+      const { data: tourBookings } = await adminForViewings
+        .from('tour_bookings')
+        .select(
+          'id, listing_id, tour_type, scheduled_for, duration_minutes, status, anonymous_label, notes, special_requests, attendees_count, proposed_by, proposed_slots, contact_name, contact_phone, contact_email, created_at, updated_at'
+        )
+        .eq('user_id', user.id)
+        .order('created_at', { ascending: false })
+        .limit(500)
+
+      if (tourBookings && tourBookings.length > 0) {
+        exportData.tour_bookings = tourBookings
+      }
+
+      // 25. Group chat feedback (GDPR Art. 15 — reason TEXT is user-authored personal data)
+      const adminForFeedback = createAdminClient()
+      const { data: groupFeedback } = await adminForFeedback
+        .from('group_feedback')
+        .select('id, chat_id, feedback_type, reason, category_issues, created_at')
+        .eq('user_id', user.id)
+        .order('created_at', { ascending: false })
+        .limit(500)
+
+      if (groupFeedback && groupFeedback.length > 0) {
+        exportData.group_feedback = groupFeedback
       }
 
       // Convert to JSON string

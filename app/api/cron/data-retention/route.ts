@@ -64,6 +64,8 @@ export async function GET(request: Request) {
       feature_waitlist: { deleted: 0, error: null as string | null },
       vibe_check: { responses_deleted: 0, events_deleted: 0, error: null as string | null },
       wish_board: { deleted: 0, error: null as string | null },
+      tour_bookings: { deleted: 0, error: null as string | null },
+      group_feedback: { deleted: 0, error: null as string | null },
       inactive_accounts: {
         warnings30d: 0,
         warnings7d: 0,
@@ -223,6 +225,43 @@ export async function GET(request: Request) {
     } catch (error) {
       results.wish_board.error = error instanceof Error ? error.message : 'Unknown error'
       safeLogger.error('[Cron] Failed to purge lab_wishes', { error })
+    }
+
+    // 7d. Purge tour_bookings older than 1 year (GDPR Art. 5(1)(e) — storage limitation)
+    //     contact_name/phone/email, notes, and special_requests are personal data.
+    //     PII columns are scrubbed earlier on inactivity anonymisation; full rows are
+    //     purged here 1 year after the booking's last update.
+    try {
+      const tourCutoff = new Date()
+      tourCutoff.setDate(tourCutoff.getDate() - 365)
+      const { count: tourDeleted, error: tourErr } = await supabase
+        .from('tour_bookings')
+        .delete({ count: 'exact' })
+        .lt('updated_at', tourCutoff.toISOString())
+      if (tourErr) throw tourErr
+      results.tour_bookings.deleted = tourDeleted ?? 0
+      safeLogger.info('[Cron] Purged expired tour_bookings', { count: results.tour_bookings.deleted })
+    } catch (error) {
+      results.tour_bookings.error = error instanceof Error ? error.message : 'Unknown error'
+      safeLogger.error('[Cron] Failed to purge tour_bookings', { error })
+    }
+
+    // 7e. Purge group_feedback older than 1 year (GDPR Art. 5(1)(e) — storage limitation)
+    //     reason TEXT is user-authored personal data. Scrubbed on inactivity; full row
+    //     purged after 1 year from creation.
+    try {
+      const feedbackCutoff = new Date()
+      feedbackCutoff.setDate(feedbackCutoff.getDate() - 365)
+      const { count: feedbackDeleted, error: feedbackErr } = await supabase
+        .from('group_feedback')
+        .delete({ count: 'exact' })
+        .lt('created_at', feedbackCutoff.toISOString())
+      if (feedbackErr) throw feedbackErr
+      results.group_feedback.deleted = feedbackDeleted ?? 0
+      safeLogger.info('[Cron] Purged expired group_feedback', { count: results.group_feedback.deleted })
+    } catch (error) {
+      results.group_feedback.error = error instanceof Error ? error.message : 'Unknown error'
+      safeLogger.error('[Cron] Failed to purge group_feedback', { error })
     }
 
     // 7. Inactive account warnings + 1-year processing (privacy policy)
