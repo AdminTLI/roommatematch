@@ -2,6 +2,14 @@
   "description": "Tracks published blog topics to reduce week-to-week repetition. Append one entry per new post.",
   "entries": [
     {
+      "slug": "sinterklaas-student-house-pakjesavond-guide-netherlands",
+      "date": "2026-12-02",
+      "category": "Lifestyle",
+      "primaryKeyword": "Sinterklaas student house Netherlands",
+      "pillar": "Seasonal December override (Sinterklaas / pakjesavond Sat 5 Dec 2026); no Priority 1 newsjack found; rotational week 49 mod 8 = 1 (Integration)",
+      "angle": "Cultural Translator: how lootjes, surprise and gedicht work in Dutch student houses for internationals and Dutch first-timers; lootjestrekken.nl 2025 (52% celebrate, 51% draw names), Wensenlijstjes 41% set budget; cheat-sheet, budget tier table, five-day checklist, house chat script; not shortage-led"
+    },
+    {
       "slug": "student-money-stress-2027-cost-checklist-netherlands",
       "date": "2026-11-25",
       "category": "Finance",

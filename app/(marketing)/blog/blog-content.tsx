@@ -36,6 +36,16 @@ const content = {
     noResults: 'No articles in this category yet.',
     posts: [
       {
+        slug: 'sinterklaas-student-house-pakjesavond-guide-netherlands',
+        title: 'Sinterklaas in a Student House: Survival Guide',
+        excerpt:
+          'Pakjesavond is Saturday 5 December. Draw names, set a budget and write a kind roast poem with a cheat-sheet, checklist and house chat script.',
+        readTime: '7 min read',
+        date: '2026-12-02',
+        category: 'Lifestyle',
+        icon: Calendar,
+      },
+      {
         slug: 'student-money-stress-2027-cost-checklist-netherlands',
         title: 'Student Money Stress: Your 2027 Cost Checklist',
         excerpt:
@@ -439,6 +449,16 @@ const content = {
     pageOf: (page: number, total: number) => `Pagina ${page} van ${total}`,
     noResults: 'Nog geen artikelen in deze categorie.',
     posts: [
+      {
+        slug: 'sinterklaas-student-house-pakjesavond-guide-netherlands',
+        title: 'Sinterklaas in het studentenhuis: overlevingsgids',
+        excerpt:
+          'Pakjesavond is zaterdag 5 december. Trek lootjes, spreek een budget af en schrijf een lief plaaggedicht met spiekbrief, checklist en huisgroepsappje.',
+        readTime: '7 min lezen',
+        date: '2026-12-02',
+        category: 'Lifestyle',
+        icon: Calendar,
+      },
       {
         slug: 'student-money-stress-2027-cost-checklist-netherlands',
         title: 'Studenten en geldstress: je kostenchecklist 2027',
