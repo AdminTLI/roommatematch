@@ -2,6 +2,24 @@
   "description": "Tracks primary source URLs and anchor stats used in blog posts to enforce citation rotation.",
   "entries": [
     {
+      "slug": "sinterklaas-student-house-pakjesavond-guide-netherlands",
+      "date": "2026-12-02",
+      "primarySourceUrls": [
+        "https://static-cdn.drawnames.com/Content/Press/20251113-NL-Persbericht-Feestdagenonderzoek.pdf",
+        "https://sinterklaas.nl/wanneer-komt-sinterklaas/",
+        "https://ntr.nl/site/nieuws/Landelijke-intocht-Sinterklaas-dit-jaar-in-Grave-Land-van-Cuijk/676/",
+        "https://wensenlijstjes.nl/nieuws/sinterklaas-houdt-hand-op-de-knip",
+        "https://vbz.nl/actueel/laatste-nieuws/persbericht-sinterklaas-2025-millennials-vieren-het-feest-steeds-meer-uit-nostalgie",
+        "https://rijmsint.nl/voorbeelden/huisgenoot"
+      ],
+      "statsUsed": [
+        "lootjestrekken.nl 2025: 52% of Dutch adults celebrate Sinterklaas; 51% of celebrants draw names; 30% via app/website",
+        "Pakjesavond Saturday 5 December 2026; intocht Grave 14 November 2026",
+        "Wensenlijstjes.nl/Multiscope 2025: 41% set a fixed gift budget beforehand; 4 in 10 find it hard to pick a fitting gift",
+        "VBZ/Peil.nl 2025: strooigoed bought by over 50% of under-25s"
+      ]
+    },
+    {
       "slug": "student-money-stress-2027-cost-checklist-netherlands",
       "date": "2026-11-25",
       "primarySourceUrls": [

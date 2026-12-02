@@ -154,7 +154,31 @@ export const RETENTION_POLICIES: RetentionPolicy[] = [
     legalBasis:
       'Legitimate interest (Art. 6(1)(f) GDPR) — aggregate marketing funnel and housing-compatibility research',
     exceptions: ['No individual erasure path since no user_id; aggregate only after 1 year'],
-  }
+  },
+  {
+    dataType: 'tour_bookings',
+    retentionDays: 365, // 1 year after updated_at
+    description:
+      'Housing viewing / tour booking records (contact_name, contact_phone, contact_email, notes, special_requests linked to user_id). Deleted on account deletion via ON DELETE CASCADE.',
+    legalBasis:
+      'Contractual necessity (Art. 6(1)(b) GDPR) — booking data needed during the housing transaction; purge PII columns on inactivity anonymisation; full row purge after 1 year from last update.',
+    exceptions: [
+      'PII columns (contact_name, contact_phone, contact_email, notes, special_requests) scrubbed earlier on inactivity anonymisation',
+      'Rows deleted on account deletion via ON DELETE CASCADE',
+    ],
+  },
+  {
+    dataType: 'group_feedback',
+    retentionDays: 365, // 1 year — same as chat messages and safety reports
+    description:
+      'User feedback submitted when leaving a group chat (feedback_type, reason TEXT, category_issues JSONB). reason is user-authored personal data.',
+    legalBasis:
+      'Legitimate interest (Art. 6(1)(f) GDPR) — aggregate roommate-compatibility quality improvement; reason column scrubbed on inactivity anonymisation.',
+    exceptions: [
+      'reason TEXT column scrubbed on inactivity anonymisation; aggregate columns (feedback_type, category_issues) may be retained longer for research',
+      'Rows deleted on account deletion via ON DELETE CASCADE',
+    ],
+  },
 ]
 
 /**

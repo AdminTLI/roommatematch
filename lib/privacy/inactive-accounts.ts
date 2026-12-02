@@ -285,6 +285,28 @@ export async function processInactiveAccounts(
         })
         .eq('user_id', userId)
 
+      // Scrub tour booking contact/notes PII (GDPR Art. 5 — storage limitation)
+      // contact_name, contact_phone, contact_email, notes, and special_requests are
+      // personal data; booking status and timestamps are retained for housing records.
+      await supabase
+        .from('tour_bookings')
+        .update({
+          contact_name: null,
+          contact_phone: null,
+          contact_email: null,
+          notes: null,
+          special_requests: null,
+        })
+        .eq('user_id', userId)
+
+      // Scrub group feedback reason (GDPR Art. 5 — storage limitation)
+      // reason TEXT is user-authored personal data; feedback_type and category_issues
+      // are aggregate compatibility data retained for platform quality analysis.
+      await supabase
+        .from('group_feedback')
+        .update({ reason: null })
+        .eq('user_id', userId)
+
       await supabase
         .from('users')
         .update({
