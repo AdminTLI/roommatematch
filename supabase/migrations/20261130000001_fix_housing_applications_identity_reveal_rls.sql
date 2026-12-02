@@ -29,13 +29,21 @@ LANGUAGE plpgsql
 SECURITY DEFINER
 SET search_path = 'pg_catalog', 'public', 'private', 'auth'
 AS $$
+DECLARE
+  jwt_role text;
 BEGIN
   -- Only fire when identity_revealed is flipping false → true.
-  IF NEW.identity_revealed = true AND OLD.identity_revealed = false THEN
-    -- auth.role() returns the Postgres role of the current JWT claim.
-    -- The app's createAdminClient() uses the service-role JWT → role = 'service_role'.
-    -- Any direct authenticated browser client → role = 'authenticated'.
-    IF (SELECT auth.role()) <> 'service_role' THEN
+  IF NEW.identity_revealed IS TRUE AND OLD.identity_revealed IS DISTINCT FROM TRUE THEN
+    -- Prefer JWT claim role (PostgREST request context); fall back to auth.role().
+    -- createAdminClient() uses the service-role JWT → role = 'service_role'.
+    -- Direct authenticated browser clients → role = 'authenticated'.
+    jwt_role := coalesce(
+      auth.jwt() ->> 'role',
+      current_setting('request.jwt.claim.role', true),
+      auth.role()
+    );
+
+    IF jwt_role IS DISTINCT FROM 'service_role' THEN
       RAISE EXCEPTION 'housing_applications.identity_revealed may only be set by the application server'
         USING ERRCODE = 'insufficient_privilege',
               DETAIL  = 'Use the accept or send_offer action via the host API route.';
@@ -45,8 +53,10 @@ BEGIN
 END;
 $$;
 
-REVOKE ALL ON FUNCTION private.prevent_client_identity_reveal() FROM PUBLIC, anon, authenticated;
-GRANT EXECUTE ON FUNCTION private.prevent_client_identity_reveal() TO service_role;
+-- authenticated must EXECUTE so the trigger can fire and raise the explicit deny;
+-- anon stays revoked. Matches other private.* trigger grants in this repo.
+REVOKE ALL ON FUNCTION private.prevent_client_identity_reveal() FROM PUBLIC, anon;
+GRANT EXECUTE ON FUNCTION private.prevent_client_identity_reveal() TO authenticated, service_role;
 
 -- Fire only when identity_revealed column is part of the UPDATE set.
 DROP TRIGGER IF EXISTS tg_prevent_client_identity_reveal ON public.housing_applications;
