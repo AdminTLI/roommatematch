@@ -2,6 +2,22 @@
   "description": "Tracks primary source URLs and anchor stats used in blog posts to enforce citation rotation.",
   "entries": [
     {
+      "slug": "new-years-eve-student-house-netherlands",
+      "date": "2026-12-10",
+      "primarySourceUrls": [
+        "https://www.rijksoverheid.nl/themas/recht-veiligheid-en-defensie/vuurwerk/maatregelen-voor-minder-gewonden-en-schade-door-vuurwerk",
+        "https://www.rijksoverheid.nl/themas/recht-veiligheid-en-defensie/vuurwerk/regels-vuurwerk",
+        "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/vuurwerk/welk-vuurwerk-afsteken",
+        "https://www.unox.nl/acties/nieuwjaarsduik.html"
+      ],
+      "statsUsed": [
+        "Consumer firework ban in force 1 August 2026: F2/F3/F4 banned to buy, keep or light; F1 still allowed",
+        "Year-change 2025-2026: 1239 fireworks injuries, 7% more than the year before, 39% under 16, half bystanders",
+        "F1 examples: knalerwten, knalbonbons, sterretjes, sierfonteintjes. Packet must say F1 and include Dutch instructions",
+        "Unox: 150+ dives, about 60,000 people, 10,000 litres of pea soup. Scheveningen 1 Jan: grounds 10:30, warm-up 11:30, dive 12:00"
+      ]
+    },
+    {
       "slug": "sinterklaas-student-house-pakjesavond-guide-netherlands",
       "date": "2026-12-02",
       "primarySourceUrls": [

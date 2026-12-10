@@ -36,6 +36,16 @@ const content = {
     noResults: 'No articles in this category yet.',
     posts: [
       {
+        slug: 'new-years-eve-student-house-netherlands',
+        title: "New Year's Eve in a Dutch Student House",
+        excerpt:
+          'Consumer fireworks are gone. Run New Year in a Dutch student house with oliebollen, sparklers, a guest cap and the optional 1 January dive.',
+        readTime: '7 min read',
+        date: '2026-12-10',
+        category: 'Lifestyle',
+        icon: Calendar,
+      },
+      {
         slug: 'sinterklaas-student-house-pakjesavond-guide-netherlands',
         title: 'Sinterklaas in a Student House: Survival Guide',
         excerpt:
@@ -449,6 +459,16 @@ const content = {
     pageOf: (page: number, total: number) => `Pagina ${page} van ${total}`,
     noResults: 'Nog geen artikelen in deze categorie.',
     posts: [
+      {
+        slug: 'new-years-eve-student-house-netherlands',
+        title: 'Oud en nieuw in het studentenhuis',
+        excerpt:
+          'Consumentenvuurwerk is weg. Zo doe je oud en nieuw in een studentenhuis: oliebollen, sterretjes, een gastenlimiet en een optionele duik.',
+        readTime: '7 min lezen',
+        date: '2026-12-10',
+        category: 'Lifestyle',
+        icon: Calendar,
+      },
       {
         slug: 'sinterklaas-student-house-pakjesavond-guide-netherlands',
         title: 'Sinterklaas in het studentenhuis: overlevingsgids',
