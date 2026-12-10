@@ -36,6 +36,16 @@ const content = {
     noResults: 'No articles in this category yet.',
     posts: [
       {
+        slug: 'student-ov-unenrollment-holiday-travel-netherlands',
+        title: 'Your Student OV Ends at Unenrollment',
+        excerpt:
+          'A Groningen court says your student OV ends when you unenroll, not on the date in a DUO letter. Holiday trains, 2026 debt amounts and a stop checklist.',
+        readTime: '8 min read',
+        date: '2026-12-10',
+        category: 'Policy',
+        icon: Shield,
+      },
+      {
         slug: 'sinterklaas-student-house-pakjesavond-guide-netherlands',
         title: 'Sinterklaas in a Student House: Survival Guide',
         excerpt:
@@ -449,6 +459,16 @@ const content = {
     pageOf: (page: number, total: number) => `Pagina ${page} van ${total}`,
     noResults: 'Nog geen artikelen in deze categorie.',
     posts: [
+      {
+        slug: 'student-ov-unenrollment-holiday-travel-netherlands',
+        title: 'Je studenten-OV stopt bij uitschrijving',
+        excerpt:
+          'De rechtbank: je studenten-OV stopt bij uitschrijving, niet op de DUO-datum. Dienstregeling, schuld 2026 en een checklist.',
+        readTime: '8 min lezen',
+        date: '2026-12-10',
+        category: 'Beleid',
+        icon: Shield,
+      },
       {
         slug: 'sinterklaas-student-house-pakjesavond-guide-netherlands',
         title: 'Sinterklaas in het studentenhuis: overlevingsgids',

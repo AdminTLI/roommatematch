@@ -2,6 +2,28 @@
   "description": "Tracks primary source URLs and anchor stats used in blog posts to enforce citation rotation.",
   "entries": [
     {
+      "slug": "student-ov-unenrollment-holiday-travel-netherlands",
+      "date": "2026-12-10",
+      "primarySourceUrls": [
+        "https://www.oogtv.nl/2026/12/oud-studenten-rug-vangen-bot-bij-rechter-studenten-ov-vervalt-bij-uitschrijving-niet-op-datum-die-jij-aangeeft-bij-duo/",
+        "https://juristi.nl/uitspraken/ecli-nl-rbnne-2026-5318/",
+        "https://www.duo.nl/particulier/studentenreisproduct-stopzetten.jsp",
+        "https://www.duo.nl/particulier/ov-schuld-terugbetalen/",
+        "https://www.duo.nl/particulier/ov-en-reizen/wanneer-reizen.jsp",
+        "https://www.duo.nl/particulier/ov-en-reizen/",
+        "https://www.duo.nl/particulier/ov-schuld-terugbetalen/betalingsregeling.jsp",
+        "https://9292.nl/actueel/dienstregeling-kerstvakantie/"
+      ],
+      "statsUsed": [
+        "Rechtbank Noord-Nederland 4 Dec 2026, ECLI:NL:RBNNE:2026:5318 / LEE 25/2089: OV-schuld EUR 464.94 upheld after unenrollment on 31 Dec 2024",
+        "OOG Groningen 8 Dec 2026: second former RUG student, no right from 1 Feb 2025, Schiphol trip 23 Feb, EUR 53 court fee returned, debt stood",
+        "DUO 2026 OV-schuld: EUR 96.09 per half month in month one, EUR 192.21 per half month after that",
+        "DUO prestatiebeurs OV: EUR 110.95/month in 2026, EUR 115.15 in 2027",
+        "DUO feestdagen 2026 include Friday 25 Dec, not Saturday 26 Dec; 1 Jan 2027 is a feestdag",
+        "9292: reduced service 19 Dec 2026 through 4 Jan 2027; 31 Dec most transport stops around 20:00; Schiphol-Amsterdam until 22:00; 1 Jan most NS trains from about 10:00"
+      ]
+    },
+    {
       "slug": "sinterklaas-student-house-pakjesavond-guide-netherlands",
       "date": "2026-12-02",
       "primarySourceUrls": [
