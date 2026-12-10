@@ -1,25 +1,26 @@
 # Social posts - 2026-12-10
 
-Article: Your Student OV Ends at Unenrollment
-URL: https://domumatch.com/blog/student-ov-unenrollment-holiday-travel-netherlands
+Article: New Year's Eve in a Dutch Student House
+URL: https://domumatch.com/blog/new-years-eve-student-house-netherlands
 
 ## LinkedIn
 
-On 4 December the Noord-Nederland district court kept two former University of Groningen students' public-transport debts in place. Their studentenreisproduct ended when the university unenrolled them, not on the later date a DUO letter repeated back from a form they had filled in themselves. In one case the upheld debt was EUR 464.94.
+This is the first Dutch New Year under the consumer firework ban. Since 1 August 2026, students may not buy, keep or light rockets and bangers. Category F1 still exists: sparklers, tiny snaps and cake fountains, if the packet says F1 and includes Dutch instructions.
 
-For student desks and welfare teams, the next three weeks are when this bites. Thesis hand-ins, programme pauses and Christmas travel overlap, and many faculty offices thin out. DUO's own rule is easy to miss in a hurry: unenrollment on the 1st of a month ends the right that month; a later date in the month ends it on the 1st of the next month. The card then has to be stopped at a station machine by the 10th, and travel with the product is already forbidden from the 1st.
+For housing teams and student associations, the practical shift is indoors. At the last year-change, 1,239 people were hurt by fireworks, 7% more than the year before. Half were bystanders. A shared hallway is a bad place for a leftover box, including one carried back from across the border.
 
-Two holiday details worth putting in a pre-departure mail:
+What helps a student house this year:
+- Say the rule before the crate arrives: no rockets, no "just one."
+- Cap the guest list and the latest arrival, so a countdown does not become an overnight guest dispute.
+- Point people at a municipal show rather than a loophole.
+- Treat the 1 January nieuwjaarsduik as opt-in. Scheveningen's Unox dive runs into the sea at 12:00, after a 10:30 opening. Local dives set their own hour.
 
-- Friday 25 December and Friday 1 January are DUO public holidays. A week subscription is discount-only those days (40% on the train), not free. Saturday 26 December is not on DUO's 2026 feestdag list.
-- 9292's reduced timetable runs from 19 December 2026 through 4 January 2027. On 31 December most services stop around 20:00. Schiphol-Amsterdam continues until 22:00. On 1 January most NS trains start around 10:00.
+The cultural piece has a Dutch cheat-sheet, a "can I light this" table, a night-of checklist and a copy-paste house chat message.
 
-A wrong DUO echo is not permission. The practical fix is a one-line confirmation of the uitschrijfdatum from the institution, before students tap in for the trip home.
+https://domumatch.com/blog/new-years-eve-student-house-netherlands
 
-https://domumatch.com/blog/student-ov-unenrollment-holiday-travel-netherlands
-
-#StudentWelfare #HigherEducation #DUO #InternationalStudents #Netherlands
+#StudentWelfare #HigherEducation #InternationalStudents #StudentHousing #Netherlands
 
 ## Instagram / WhatsApp caption
 
-Your student OV does not end on the date in that DUO letter. It ends when your school unenrolls you, and a Groningen court just kept the debts. Week subscription? Christmas Day and New Year's Day are discount days, not free Fridays. And on 31 Dec most trains stop around 20:00. Checklist and a copy-paste mail to your student desk are on the blog. Who in the house is actually on a train that day?
+New Year's plot twist: the rockets are illegal now, the oliebollen are not. Sparklers only if the packet says F1, outside, then into a bucket. No "just one from Germany." Guest cap before 23:10, and the sea dive on 1 January is a yes or a no, not a loyalty test. Who in your house was about to suggest vuurpijlen?

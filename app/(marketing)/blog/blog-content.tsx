@@ -36,14 +36,14 @@ const content = {
     noResults: 'No articles in this category yet.',
     posts: [
       {
-        slug: 'student-ov-unenrollment-holiday-travel-netherlands',
-        title: 'Your Student OV Ends at Unenrollment',
+        slug: 'new-years-eve-student-house-netherlands',
+        title: "New Year's Eve in a Dutch Student House",
         excerpt:
-          'A Groningen court says your student OV ends when you unenroll, not on the date in a DUO letter. Holiday trains, 2026 debt amounts and a stop checklist.',
-        readTime: '8 min read',
+          'Consumer fireworks are gone. Run New Year in a Dutch student house with oliebollen, sparklers, a guest cap and the optional 1 January dive.',
+        readTime: '7 min read',
         date: '2026-12-10',
-        category: 'Policy',
-        icon: Shield,
+        category: 'Lifestyle',
+        icon: Calendar,
       },
       {
         slug: 'sinterklaas-student-house-pakjesavond-guide-netherlands',
@@ -460,14 +460,14 @@ const content = {
     noResults: 'Nog geen artikelen in deze categorie.',
     posts: [
       {
-        slug: 'student-ov-unenrollment-holiday-travel-netherlands',
-        title: 'Je studenten-OV stopt bij uitschrijving',
+        slug: 'new-years-eve-student-house-netherlands',
+        title: 'Oud en nieuw in het studentenhuis',
         excerpt:
-          'De rechtbank: je studenten-OV stopt bij uitschrijving, niet op de DUO-datum. Dienstregeling, schuld 2026 en een checklist.',
-        readTime: '8 min lezen',
+          'Consumentenvuurwerk is weg. Zo doe je oud en nieuw in een studentenhuis: oliebollen, sterretjes, een gastenlimiet en een optionele duik.',
+        readTime: '7 min lezen',
         date: '2026-12-10',
-        category: 'Beleid',
-        icon: Shield,
+        category: 'Lifestyle',
+        icon: Calendar,
       },
       {
         slug: 'sinterklaas-student-house-pakjesavond-guide-netherlands',

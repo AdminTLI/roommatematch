@@ -2,25 +2,19 @@
   "description": "Tracks primary source URLs and anchor stats used in blog posts to enforce citation rotation.",
   "entries": [
     {
-      "slug": "student-ov-unenrollment-holiday-travel-netherlands",
+      "slug": "new-years-eve-student-house-netherlands",
       "date": "2026-12-10",
       "primarySourceUrls": [
-        "https://www.oogtv.nl/2026/12/oud-studenten-rug-vangen-bot-bij-rechter-studenten-ov-vervalt-bij-uitschrijving-niet-op-datum-die-jij-aangeeft-bij-duo/",
-        "https://juristi.nl/uitspraken/ecli-nl-rbnne-2026-5318/",
-        "https://www.duo.nl/particulier/studentenreisproduct-stopzetten.jsp",
-        "https://www.duo.nl/particulier/ov-schuld-terugbetalen/",
-        "https://www.duo.nl/particulier/ov-en-reizen/wanneer-reizen.jsp",
-        "https://www.duo.nl/particulier/ov-en-reizen/",
-        "https://www.duo.nl/particulier/ov-schuld-terugbetalen/betalingsregeling.jsp",
-        "https://9292.nl/actueel/dienstregeling-kerstvakantie/"
+        "https://www.rijksoverheid.nl/themas/recht-veiligheid-en-defensie/vuurwerk/maatregelen-voor-minder-gewonden-en-schade-door-vuurwerk",
+        "https://www.rijksoverheid.nl/themas/recht-veiligheid-en-defensie/vuurwerk/regels-vuurwerk",
+        "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/vuurwerk/welk-vuurwerk-afsteken",
+        "https://www.unox.nl/acties/nieuwjaarsduik.html"
       ],
       "statsUsed": [
-        "Rechtbank Noord-Nederland 4 Dec 2026, ECLI:NL:RBNNE:2026:5318 / LEE 25/2089: OV-schuld EUR 464.94 upheld after unenrollment on 31 Dec 2024",
-        "OOG Groningen 8 Dec 2026: second former RUG student, no right from 1 Feb 2025, Schiphol trip 23 Feb, EUR 53 court fee returned, debt stood",
-        "DUO 2026 OV-schuld: EUR 96.09 per half month in month one, EUR 192.21 per half month after that",
-        "DUO prestatiebeurs OV: EUR 110.95/month in 2026, EUR 115.15 in 2027",
-        "DUO feestdagen 2026 include Friday 25 Dec, not Saturday 26 Dec; 1 Jan 2027 is a feestdag",
-        "9292: reduced service 19 Dec 2026 through 4 Jan 2027; 31 Dec most transport stops around 20:00; Schiphol-Amsterdam until 22:00; 1 Jan most NS trains from about 10:00"
+        "Consumer firework ban in force 1 August 2026: F2/F3/F4 banned to buy, keep or light; F1 still allowed",
+        "Year-change 2025-2026: 1239 fireworks injuries, 7% more than the year before, 39% under 16, half bystanders",
+        "F1 examples: knalerwten, knalbonbons, sterretjes, sierfonteintjes. Packet must say F1 and include Dutch instructions",
+        "Unox: 150+ dives, about 60,000 people, 10,000 litres of pea soup. Scheveningen 1 Jan: grounds 10:30, warm-up 11:30, dive 12:00"
       ]
     },
     {

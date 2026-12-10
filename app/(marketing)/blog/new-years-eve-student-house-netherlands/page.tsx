@@ -1,31 +1,31 @@
 import { Metadata } from 'next'
-import { StudentOvUnenrollmentArticle } from './article-content'
+import { NewYearsEveStudentHouseArticle } from './article-content'
 
 export const metadata: Metadata = {
-  title: 'Your Student OV Ends at Unenrollment | Domu Match',
+  title: "New Year's Eve in a Dutch Student House | Domu Match",
   description:
-    'A Groningen court says your student OV ends when you unenroll, not on the date in a DUO letter. Holiday trains, 2026 debt amounts and a stop checklist.',
+    'Consumer fireworks are gone. Run New Year in a Dutch student house with oliebollen, sparklers, a guest cap and the optional 1 January dive.',
   keywords:
-    'student OV unenrollment Netherlands, studentenreisproduct stopzetten, holiday trains student OV, OV-schuld 2026, kerstvakantie studentenreisproduct',
+    "New Year's Eve student house Netherlands, oud en nieuw studentenhuis, vuurwerkverbod studenten, nieuwjaarsduik studenten, oliebollen huisgenoten",
   openGraph: {
-    title: 'Your Student OV Ends at Unenrollment',
+    title: "New Year's Eve in a Dutch Student House",
     description:
-      'The travel product ends on your school unenrollment date. Here is the holiday timetable, the 2026 debt math and a stop checklist.',
+      'The first New Year without consumer rockets. A house plan for oliebollen, legal sparklers, guests and the morning dive.',
     type: 'article',
     publishedTime: '2026-12-10',
     authors: ['Domu Match Team'],
   },
 }
 
-export default function StudentOvUnenrollmentPage() {
+export default function NewYearsEveStudentHousePage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@graph': [
       {
         '@type': 'BlogPosting',
-        headline: 'Your Student OV Ends at Unenrollment',
+        headline: "New Year's Eve in a Dutch Student House",
         description:
-          'Practical guide after the 4 December 2026 Groningen rulings: the student travel product ends when your institution unenrolls you, with 2026 OV-schuld amounts, Christmas timetable rules and a stop checklist for Dutch and international students.',
+          'Cultural guide to oud en nieuw in a Dutch student house after the consumer firework ban: what F1 sparklers still allow, how to host the night, and the optional 1 January nieuwjaarsduik.',
         image: 'https://domumatch.com/images/logo.png',
         datePublished: '2026-12-10',
         dateModified: '2026-12-10',
@@ -46,12 +46,11 @@ export default function StudentOvUnenrollmentPage() {
         },
         mainEntityOfPage: {
           '@type': 'WebPage',
-          '@id':
-            'https://domumatch.com/blog/student-ov-unenrollment-holiday-travel-netherlands',
+          '@id': 'https://domumatch.com/blog/new-years-eve-student-house-netherlands',
         },
-        articleSection: 'Policy',
+        articleSection: 'Lifestyle',
         keywords:
-          'student OV unenrollment Netherlands, studentenreisproduct stopzetten, holiday trains student OV, OV-schuld 2026',
+          "New Year's Eve student house Netherlands, oud en nieuw studentenhuis, vuurwerkverbod, nieuwjaarsduik",
       },
       {
         '@type': 'BreadcrumbList',
@@ -71,8 +70,8 @@ export default function StudentOvUnenrollmentPage() {
           {
             '@type': 'ListItem',
             position: 3,
-            name: 'Your Student OV Ends at Unenrollment',
-            item: 'https://domumatch.com/blog/student-ov-unenrollment-holiday-travel-netherlands',
+            name: "New Year's Eve in a Dutch Student House",
+            item: 'https://domumatch.com/blog/new-years-eve-student-house-netherlands',
           },
         ],
       },
@@ -85,7 +84,7 @@ export default function StudentOvUnenrollmentPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <StudentOvUnenrollmentArticle />
+      <NewYearsEveStudentHouseArticle />
     </>
   )
 }
