@@ -307,6 +307,21 @@ export async function processInactiveAccounts(
         .update({ reason: null })
         .eq('user_id', userId)
 
+      // Scrub housing application personal data (GDPR Art. 5 — storage limitation)
+      // motivation_letter is user-authored personal data (personal statement about
+      // lifestyle, finances, relationships, etc.) — purpose ends once inactive.
+      // rejection_note is host-authored text that describes the applicant personally.
+      // Both columns are included in DSAR export (section 23) confirming PII status.
+      // The housing_applications FK to auth.users uses ON DELETE CASCADE, so rows
+      // are removed on full account deletion; here we only scrub content for inactivity.
+      await supabase
+        .from('housing_applications')
+        .update({
+          motivation_letter: null,
+          rejection_note: null,
+        })
+        .eq('user_id', userId)
+
       await supabase
         .from('users')
         .update({

@@ -179,6 +179,19 @@ export const RETENTION_POLICIES: RetentionPolicy[] = [
       'Rows deleted on account deletion via ON DELETE CASCADE',
     ],
   },
+  {
+    dataType: 'housing_applications',
+    retentionDays: 365, // PII columns scrubbed after 1 year of account inactivity; structural rows retained as housing transaction record
+    description:
+      'Housing application records including motivation_letter (user-authored personal statement) and rejection_note (host-authored text about the applicant). Both columns are personal data confirmed by DSAR export section 23.',
+    legalBasis:
+      'Contractual necessity (Art. 6(1)(b) GDPR) — housing transaction record; motivation_letter and rejection_note scrubbed on inactivity anonymisation after the contractual purpose ends.',
+    exceptions: [
+      'motivation_letter and rejection_note scrubbed on inactivity anonymisation (1-year threshold)',
+      'Full rows deleted on account deletion via ON DELETE CASCADE on user_id FK',
+      'Structural fields (status, scores, timestamps) may be retained as anonymised housing transaction records',
+    ],
+  },
 ]
 
 /**
