@@ -2,6 +2,14 @@
   "description": "Tracks published blog topics to reduce week-to-week repetition. Append one entry per new post.",
   "entries": [
     {
+      "slug": "student-house-heating-energy-bills-netherlands",
+      "date": "2026-12-23",
+      "category": "Lifestyle",
+      "primaryKeyword": "student house heating Netherlands",
+      "pillar": "Seasonal December override (winter house heating / energy bill hacks). Priority 1: no enacted national student-policy change in the last 7-14 days (WIB still in Eerste Kamer written consultation; RUG cuts institutional; Minerva party incident local). Rotational ISO week 52 mod 8 = 4 unused. Anti-fatigue: no Housing/Retention in last 8.",
+      "angle": "Practical Toolkit: 19/15/10 thermostat rules, voorschot vs all-in vs own contract, jaarafrekening by 30 June, heating defects, CO alarms, Noodfonds Energie 4 Jan-7 May 2027. IBB Utrecht heating outage as a defect example, not a shortage thesis. Cheat-sheet, energy-setup table, screenshot checklist, landlord email + house chat script. SKDB refreshed 2026-12-23 and not cited."
+    },
+    {
       "slug": "new-years-eve-student-house-netherlands",
       "date": "2026-12-10",
       "category": "Lifestyle",

@@ -2,6 +2,28 @@
   "description": "Tracks primary source URLs and anchor stats used in blog posts to enforce citation rotation.",
   "entries": [
     {
+      "slug": "student-house-heating-energy-bills-netherlands",
+      "date": "2026-12-23",
+      "primarySourceUrls": [
+        "https://www.milieucentraal.nl/energie-besparen/duurzaam-verwarmen-en-koelen/bespaartips-verwarming/",
+        "https://www.milieucentraal.nl/spullen-en-kleding/belangrijke-momenten/op-kamers/",
+        "https://www.brandweer.nl/nieuws/veilig-en-warm-de-winter-in/",
+        "https://www.brandweer.nl/onderwerpen/studenten/",
+        "https://www.huurcommissie.nl/support/beleidsboeken/servicekosten/hoofdstuk-4-het-voorschotbedrag-servicekosten",
+        "https://www.huurcommissie.nl/support/beleidsboeken/servicekosten/procedureregels",
+        "https://www.huurcommissie.nl/support/onderhoud-en-gebreken-check/gebreken/verwarming",
+        "https://www.rijksoverheid.nl/actueel/nieuws/2026/09/29/noodfonds-energie-gaat-open",
+        "https://www.noodfondsenergie.nl/",
+        "https://dub.uu.nl/en/news/90-ibb-residents-compensated-renovation-nuisance"
+      ],
+      "statsUsed": [
+        "Milieu Centraal: 19C at home, 15C night/away, 10C holiday; 1 degree ~EUR 170/year; night 15 ~EUR 60; away 4 weekdays ~EUR 120; gas price EUR 1.37/m3; 1970 corner house example",
+        "Huurcommissie: voorschot at least twice expected costs is too high; 2026 servicekosten settlement due 30 June 2027",
+        "Noodfonds Energie: apply 4 Jan-7 May 2027; students and blokverwarming eligible; EUR 120-1800; grid tariffs rise January 2027",
+        "DUB 17 Dec 2026: ~90 IBB Utrecht residents without heating during renovation; compensation via contractor; first block heating due back 19 Dec"
+      ]
+    },
+    {
       "slug": "new-years-eve-student-house-netherlands",
       "date": "2026-12-10",
       "primarySourceUrls": [
