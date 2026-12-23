@@ -36,6 +36,16 @@ const content = {
     noResults: 'No articles in this category yet.',
     posts: [
       {
+        slug: 'student-house-heating-energy-bills-netherlands',
+        title: 'Student House Heating This Winter',
+        excerpt:
+          'Set 19 degrees, split the voorschot and check the CO alarm. A winter heating plan for Dutch and international student houses.',
+        readTime: '7 min read',
+        date: '2026-12-23',
+        category: 'Lifestyle',
+        icon: Calendar,
+      },
+      {
         slug: 'new-years-eve-student-house-netherlands',
         title: "New Year's Eve in a Dutch Student House",
         excerpt:
@@ -459,6 +469,16 @@ const content = {
     pageOf: (page: number, total: number) => `Pagina ${page} van ${total}`,
     noResults: 'Nog geen artikelen in deze categorie.',
     posts: [
+      {
+        slug: 'student-house-heating-energy-bills-netherlands',
+        title: 'Verwarming in het studentenhuis deze winter',
+        excerpt:
+          'Zet 19 graden, verdeel het voorschot en check de CO-melder. Een winterplan voor Nederlandse en internationale studentenhuizen.',
+        readTime: '7 min lezen',
+        date: '2026-12-23',
+        category: 'Lifestyle',
+        icon: Calendar,
+      },
       {
         slug: 'new-years-eve-student-house-netherlands',
         title: 'Oud en nieuw in het studentenhuis',

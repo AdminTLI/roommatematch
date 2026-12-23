@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-10T10:16:09.318Z",
+  "generatedAt": "2026-12-23T06:05:32.386Z",
   "skdbRelease": "26.3",
-  "peildatum": "2026-12-10",
+  "peildatum": "2026-12-23",
   "attribution": "Studiekeuzedatabase (LCSK)",
   "sourceMode": "api",
   "facts": [
     {
       "id": "programmes_total_count",
       "label": "Programmes in Studiekeuzedatabase (API)",
-      "value": 3312,
+      "value": 3328,
       "unit": "count",
       "scope": "nl",
       "source": "opleidingen"
@@ -16,7 +16,7 @@
     {
       "id": "programmes_active_count",
       "label": "Active programmes (at least one open vorm)",
-      "value": 3312,
+      "value": 3328,
       "unit": "count",
       "scope": "nl",
       "source": "opleidingen"
@@ -24,7 +24,7 @@
     {
       "id": "programmes_with_admission_requirements_count",
       "label": "Programmes with admission requirements text",
-      "value": 3308,
+      "value": 3322,
       "unit": "count",
       "scope": "nl",
       "source": "opleidingen"
@@ -32,7 +32,7 @@
     {
       "id": "programmes_with_admission_requirements_pct",
       "label": "Share of programmes with admission requirements",
-      "value": 99.9,
+      "value": 99.8,
       "unit": "percent",
       "scope": "nl",
       "source": "opleidingen"
@@ -40,7 +40,7 @@
     {
       "id": "programmes_with_ects_count",
       "label": "Programmes with ECTS credits",
-      "value": 3312,
+      "value": 3328,
       "unit": "count",
       "scope": "nl",
       "source": "opleidingen"
@@ -56,7 +56,7 @@
     {
       "id": "programmes_bachelor_count",
       "label": "Bachelor programmes (inferred level)",
-      "value": 2002,
+      "value": 2013,
       "unit": "count",
       "scope": "nl",
       "source": "opleidingen"
@@ -64,7 +64,7 @@
     {
       "id": "programmes_master_count",
       "label": "Master programmes (inferred level)",
-      "value": 1310,
+      "value": 1315,
       "unit": "count",
       "scope": "nl",
       "source": "opleidingen"
@@ -90,14 +90,14 @@
     {
       "cluster": "Bedrijfskunde en management",
       "sector": "Economie en Bedrijf",
-      "programmeCount": 169,
-      "activeCount": 169
+      "programmeCount": 170,
+      "activeCount": 170
     },
     {
       "cluster": "Informatica",
       "sector": "Exact en Informatica",
-      "programmeCount": 118,
-      "activeCount": 118
+      "programmeCount": 120,
+      "activeCount": 120
     },
     {
       "cluster": "Bedrijfskunde",
@@ -108,8 +108,14 @@
     {
       "cluster": "Pedagogiek",
       "sector": "Onderwijs en Opvoeding",
-      "programmeCount": 81,
-      "activeCount": 81
+      "programmeCount": 82,
+      "activeCount": 82
+    },
+    {
+      "cluster": "Gezondheidswetenschappen",
+      "sector": "Gezondheid",
+      "programmeCount": 73,
+      "activeCount": 73
     },
     {
       "cluster": "Kunstacademie",
@@ -118,16 +124,10 @@
       "activeCount": 71
     },
     {
-      "cluster": "Gezondheidswetenschappen",
-      "sector": "Gezondheid",
-      "programmeCount": 71,
-      "activeCount": 71
-    },
-    {
       "cluster": "Lerarenopleidingen maatschappijvakken",
       "sector": "Onderwijs en Opvoeding",
-      "programmeCount": 67,
-      "activeCount": 67
+      "programmeCount": 68,
+      "activeCount": 68
     },
     {
       "cluster": "Communicatie",
@@ -144,8 +144,8 @@
     {
       "cluster": "Werktuigbouwkunde",
       "sector": "Techniek",
-      "programmeCount": 64,
-      "activeCount": 64
+      "programmeCount": 65,
+      "activeCount": 65
     },
     {
       "cluster": "Social Work",
@@ -162,8 +162,8 @@
     {
       "cluster": "Recht",
       "sector": "Recht en Bestuur",
-      "programmeCount": 57,
-      "activeCount": 57
+      "programmeCount": 56,
+      "activeCount": 56
     },
     {
       "cluster": "Verpleegkunde",
@@ -292,6 +292,12 @@
       "activeCount": 34
     },
     {
+      "cluster": "Business Studies",
+      "sector": "Economie en Bedrijf",
+      "programmeCount": 33,
+      "activeCount": 33
+    },
+    {
       "cluster": "Wijsbegeerte",
       "sector": "Kunst en Cultuur",
       "programmeCount": 32,
@@ -346,6 +352,12 @@
       "activeCount": 28
     },
     {
+      "cluster": "Bèta en Beleid",
+      "sector": "Techniek",
+      "programmeCount": 28,
+      "activeCount": 28
+    },
+    {
       "cluster": "Chemie en Chemische technologie",
       "sector": "Exact en Informatica",
       "programmeCount": 28,
@@ -358,22 +370,16 @@
       "activeCount": 27
     },
     {
-      "cluster": "Bèta en Beleid",
-      "sector": "Techniek",
-      "programmeCount": 27,
-      "activeCount": 27
-    },
-    {
-      "cluster": "Business Studies",
-      "sector": "Economie en Bedrijf",
-      "programmeCount": 27,
-      "activeCount": 27
-    },
-    {
       "cluster": "Management in de Zorg",
       "sector": "Gezondheid",
       "programmeCount": 27,
       "activeCount": 27
+    },
+    {
+      "cluster": "Financial Services Management",
+      "sector": "Economie en Bedrijf",
+      "programmeCount": 25,
+      "activeCount": 25
     },
     {
       "cluster": "Biologie",
@@ -388,16 +394,16 @@
       "activeCount": 25
     },
     {
-      "cluster": "Financial Services Management",
-      "sector": "Economie en Bedrijf",
-      "programmeCount": 24,
-      "activeCount": 24
-    },
-    {
       "cluster": "Small Business en Retail Management",
       "sector": "Economie en Bedrijf",
       "programmeCount": 23,
       "activeCount": 23
+    },
+    {
+      "cluster": "Facility management",
+      "sector": "Economie en Bedrijf",
+      "programmeCount": 22,
+      "activeCount": 22
     },
     {
       "cluster": "Natuur- en Sterrenkunde",
@@ -424,12 +430,6 @@
       "activeCount": 21
     },
     {
-      "cluster": "Facility management",
-      "sector": "Economie en Bedrijf",
-      "programmeCount": 21,
-      "activeCount": 21
-    },
-    {
       "cluster": "Culturele antropologie",
       "sector": "Gedrag en Maatschappij",
       "programmeCount": 21,
@@ -448,12 +448,6 @@
       "activeCount": 21
     },
     {
-      "cluster": "Archeologie",
-      "sector": "Kunst en Cultuur",
-      "programmeCount": 20,
-      "activeCount": 20
-    },
-    {
       "cluster": "Dans",
       "sector": "Kunst en Cultuur",
       "programmeCount": 20,
@@ -470,6 +464,12 @@
       "sector": "Aarde en Milieu",
       "programmeCount": 19,
       "activeCount": 19
+    },
+    {
+      "cluster": "Archeologie",
+      "sector": "Kunst en Cultuur",
+      "programmeCount": 18,
+      "activeCount": 18
     },
     {
       "cluster": "Sport en Bewegen",
@@ -526,6 +526,12 @@
       "activeCount": 18
     },
     {
+      "cluster": "Voeding",
+      "sector": "Aarde en Milieu",
+      "programmeCount": 17,
+      "activeCount": 17
+    },
+    {
       "cluster": "Toneel",
       "sector": "Kunst en Cultuur",
       "programmeCount": 16,
@@ -536,6 +542,12 @@
       "sector": "Gedrag en Maatschappij",
       "programmeCount": 16,
       "activeCount": 16
+    },
+    {
+      "cluster": "Vastgoed en Makelaardij",
+      "sector": "Economie en Bedrijf",
+      "programmeCount": 15,
+      "activeCount": 15
     },
     {
       "cluster": "Bestuurskunde",
@@ -562,20 +574,8 @@
       "activeCount": 15
     },
     {
-      "cluster": "Voeding",
-      "sector": "Aarde en Milieu",
-      "programmeCount": 15,
-      "activeCount": 15
-    },
-    {
       "cluster": "Criminologie",
       "sector": "Recht en Bestuur",
-      "programmeCount": 14,
-      "activeCount": 14
-    },
-    {
-      "cluster": "Vastgoed en Makelaardij",
-      "sector": "Economie en Bedrijf",
       "programmeCount": 14,
       "activeCount": 14
     },
@@ -590,12 +590,6 @@
       "sector": "Techniek",
       "programmeCount": 14,
       "activeCount": 14
-    },
-    {
-      "cluster": "Overige Europese talen en culturen",
-      "sector": "Taal en Communicatie",
-      "programmeCount": 13,
-      "activeCount": 13
     },
     {
       "cluster": "Politicologie",
@@ -617,6 +611,12 @@
     },
     {
       "cluster": "Nederlandse taal en cultuur",
+      "sector": "Taal en Communicatie",
+      "programmeCount": 12,
+      "activeCount": 12
+    },
+    {
+      "cluster": "Overige Europese talen en culturen",
       "sector": "Taal en Communicatie",
       "programmeCount": 12,
       "activeCount": 12
@@ -853,33 +853,33 @@
   "bySector": [
     {
       "sector": "Economie en Bedrijf",
-      "programmeCount": 702,
-      "activeCount": 702
+      "programmeCount": 712,
+      "activeCount": 712
     },
     {
       "sector": "Onderwijs en Opvoeding",
-      "programmeCount": 437,
-      "activeCount": 437
+      "programmeCount": 439,
+      "activeCount": 439
     },
     {
       "sector": "Techniek",
-      "programmeCount": 328,
-      "activeCount": 328
+      "programmeCount": 330,
+      "activeCount": 330
     },
     {
       "sector": "Kunst en Cultuur",
-      "programmeCount": 323,
-      "activeCount": 323
+      "programmeCount": 321,
+      "activeCount": 321
     },
     {
       "sector": "Gezondheid",
-      "programmeCount": 301,
-      "activeCount": 301
+      "programmeCount": 303,
+      "activeCount": 303
     },
     {
       "sector": "Exact en Informatica",
-      "programmeCount": 293,
-      "activeCount": 293
+      "programmeCount": 295,
+      "activeCount": 295
     },
     {
       "sector": "Gedrag en Maatschappij",
@@ -888,18 +888,18 @@
     },
     {
       "sector": "Recht en Bestuur",
-      "programmeCount": 244,
-      "activeCount": 244
+      "programmeCount": 243,
+      "activeCount": 243
     },
     {
       "sector": "Taal en Communicatie",
-      "programmeCount": 196,
-      "activeCount": 196
+      "programmeCount": 195,
+      "activeCount": 195
     },
     {
       "sector": "Aarde en Milieu",
-      "programmeCount": 173,
-      "activeCount": 173
+      "programmeCount": 175,
+      "activeCount": 175
     },
     {
       "sector": "Interdisciplinair",
@@ -911,8 +911,8 @@
     {
       "instellingSkdb": 183,
       "instellingNaam": "Fontys Hogeschool",
-      "programmeCount": 168,
-      "activeCount": 168
+      "programmeCount": 169,
+      "activeCount": 169
     },
     {
       "instellingSkdb": 54,
@@ -929,18 +929,18 @@
     {
       "instellingSkdb": 45,
       "instellingNaam": "Universiteit Leiden",
-      "programmeCount": 132,
-      "activeCount": 132
-    },
-    {
-      "instellingSkdb": 55,
-      "instellingNaam": "Vrije Universiteit Amsterdam",
-      "programmeCount": 132,
-      "activeCount": 132
+      "programmeCount": 131,
+      "activeCount": 131
     },
     {
       "instellingSkdb": 263,
       "instellingNaam": "NHL Stenden",
+      "programmeCount": 129,
+      "activeCount": 129
+    },
+    {
+      "instellingSkdb": 55,
+      "instellingNaam": "Vrije Universiteit Amsterdam",
       "programmeCount": 129,
       "activeCount": 129
     },
@@ -965,8 +965,8 @@
     {
       "instellingSkdb": 56,
       "instellingNaam": "Radboud Universiteit",
-      "programmeCount": 102,
-      "activeCount": 102
+      "programmeCount": 104,
+      "activeCount": 104
     },
     {
       "instellingSkdb": 104,
@@ -975,14 +975,14 @@
       "activeCount": 102
     },
     {
-      "instellingSkdb": 184,
-      "instellingNaam": "Saxion",
-      "programmeCount": 96,
-      "activeCount": 96
-    },
-    {
       "instellingSkdb": 181,
       "instellingNaam": "Hogeschool Inholland",
+      "programmeCount": 97,
+      "activeCount": 97
+    },
+    {
+      "instellingSkdb": 184,
+      "instellingNaam": "Saxion",
       "programmeCount": 96,
       "activeCount": 96
     },
@@ -1025,8 +1025,8 @@
     {
       "instellingSkdb": 124,
       "instellingNaam": "Hogeschool Tio",
-      "programmeCount": 72,
-      "activeCount": 72
+      "programmeCount": 78,
+      "activeCount": 78
     },
     {
       "instellingSkdb": 57,
@@ -1049,8 +1049,8 @@
     {
       "instellingSkdb": 65,
       "instellingNaam": "Zuyd Hogeschool",
-      "programmeCount": 53,
-      "activeCount": 53
+      "programmeCount": 54,
+      "activeCount": 54
     },
     {
       "instellingSkdb": 52,
@@ -1061,8 +1061,8 @@
     {
       "instellingSkdb": 49,
       "instellingNaam": "Technische Universiteit Delft",
-      "programmeCount": 50,
-      "activeCount": 50
+      "programmeCount": 51,
+      "activeCount": 51
     },
     {
       "instellingSkdb": 91,
@@ -1073,8 +1073,8 @@
     {
       "instellingSkdb": 96,
       "instellingNaam": "LOI Hogeschool",
-      "programmeCount": 39,
-      "activeCount": 39
+      "programmeCount": 41,
+      "activeCount": 41
     },
     {
       "instellingSkdb": 44,
@@ -1119,6 +1119,12 @@
       "activeCount": 23
     },
     {
+      "instellingSkdb": 168,
+      "instellingNaam": "TIAS School for Business and Society",
+      "programmeCount": 23,
+      "activeCount": 23
+    },
+    {
       "instellingSkdb": 101,
       "instellingNaam": "Christelijke Hogeschool Ede",
       "programmeCount": 22,
@@ -1127,12 +1133,6 @@
     {
       "instellingSkdb": 138,
       "instellingNaam": "Open Universiteit",
-      "programmeCount": 21,
-      "activeCount": 21
-    },
-    {
-      "instellingSkdb": 168,
-      "instellingNaam": "TIAS School for Business and Society",
       "programmeCount": 21,
       "activeCount": 21
     },
@@ -1149,6 +1149,12 @@
       "activeCount": 19
     },
     {
+      "instellingSkdb": 40,
+      "instellingNaam": "HAS green academy",
+      "programmeCount": 17,
+      "activeCount": 17
+    },
+    {
       "instellingSkdb": 85,
       "instellingNaam": "Business School Notenboom",
       "programmeCount": 16,
@@ -1161,20 +1167,14 @@
       "activeCount": 16
     },
     {
-      "instellingSkdb": 40,
-      "instellingNaam": "HAS green academy",
-      "programmeCount": 16,
-      "activeCount": 16
+      "instellingSkdb": 259,
+      "instellingNaam": "HBO Academy",
+      "programmeCount": 15,
+      "activeCount": 15
     },
     {
       "instellingSkdb": 87,
       "instellingNaam": "Hogeschool Schoevers",
-      "programmeCount": 14,
-      "activeCount": 14
-    },
-    {
-      "instellingSkdb": 259,
-      "instellingNaam": "HBO Academy",
       "programmeCount": 14,
       "activeCount": 14
     },
@@ -1287,6 +1287,12 @@
       "activeCount": 6
     },
     {
+      "instellingSkdb": 66,
+      "instellingNaam": "Hogeschool IPABO",
+      "programmeCount": 5,
+      "activeCount": 5
+    },
+    {
       "instellingSkdb": 81,
       "instellingNaam": "Universiteit voor Humanistiek",
       "programmeCount": 5,
@@ -1305,10 +1311,10 @@
       "activeCount": 5
     },
     {
-      "instellingSkdb": 66,
-      "instellingNaam": "Hogeschool IPABO",
-      "programmeCount": 4,
-      "activeCount": 4
+      "instellingSkdb": 2124,
+      "instellingNaam": "SRH Haarlem University of Applied Sciences",
+      "programmeCount": 5,
+      "activeCount": 5
     },
     {
       "instellingSkdb": 253,
@@ -1325,12 +1331,6 @@
     {
       "instellingSkdb": 265,
       "instellingNaam": "Academica University of Applied Sciences",
-      "programmeCount": 4,
-      "activeCount": 4
-    },
-    {
-      "instellingSkdb": 2124,
-      "instellingNaam": "SRH Haarlem University of Applied Sciences",
       "programmeCount": 4,
       "activeCount": 4
     },

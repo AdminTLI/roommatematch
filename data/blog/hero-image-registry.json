@@ -130,6 +130,11 @@
       "slug": "new-years-eve-student-house-netherlands",
       "imageKey": "studentsCollaborating",
       "date": "2026-12-10"
+    },
+    {
+      "slug": "student-house-heating-energy-bills-netherlands",
+      "imageKey": "sharedKitchen",
+      "date": "2026-12-23"
     }
   ]
 }
