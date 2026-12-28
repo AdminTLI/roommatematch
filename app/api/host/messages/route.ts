@@ -4,6 +4,11 @@ import { requireHostProfile } from '@/lib/host/auth'
 
 /**
  * List host↔applicant chats for the current host (housing_application linked only).
+ *
+ * PII gating: applicant real name, avatar, and user_id are only surfaced when
+ * identity_revealed === true (set server-side by the accept/send_offer flow).
+ * Before reveal, only the anonymous_label is returned — mirroring the behaviour
+ * of GET /api/host/applications.
  */
 export async function GET() {
   const hostReq = await requireHostProfile()
@@ -31,13 +36,23 @@ export async function GET() {
 
   const listingTitle = new Map((listings || []).map((l) => [l.id, l.title]))
   const chatIds = appsWithChat.map((a) => a.host_chat_id as string)
-  const applicantIds = [...new Set(appsWithChat.map((a) => a.user_id))]
+
+  // Only fetch real profiles for applications that have been formally accepted
+  // (identity_revealed = true). Fetching PII for non-revealed applicants would
+  // expose student real names/avatars before the host completes the accept flow.
+  const revealedApplicantIds = [
+    ...new Set(
+      appsWithChat.filter((a) => a.identity_revealed).map((a) => a.user_id as string)
+    ),
+  ]
 
   const [{ data: profiles }, { data: memberships }] = await Promise.all([
-    admin
-      .from('profiles')
-      .select('user_id, first_name, last_name, avatar_url, verification_status')
-      .in('user_id', applicantIds),
+    revealedApplicantIds.length > 0
+      ? admin
+          .from('profiles')
+          .select('user_id, first_name, last_name, avatar_url, verification_status')
+          .in('user_id', revealedApplicantIds)
+      : Promise.resolve({ data: [] as Array<{ user_id: string; first_name: string | null; last_name: string | null; avatar_url: string | null; verification_status: string | null }> }),
     admin
       .from('chat_members')
       .select('chat_id, last_read_at')
@@ -66,7 +81,6 @@ export async function GET() {
   const threads = await Promise.all(
     appsWithChat.map(async (app) => {
       const chatId = app.host_chat_id as string
-      const profile = profileMap.get(app.user_id)
       const lastRead = readMap.get(chatId)
       let unreadQ = admin
         .from('messages')
@@ -76,7 +90,12 @@ export async function GET() {
       if (lastRead) unreadQ = unreadQ.gt('created_at', lastRead)
       const { count } = await unreadQ
       const latest = latestByChat.get(chatId)
-      const name = profile
+
+      // Gate PII fields behind identity_revealed.
+      // Before reveal: show only the anonymous label assigned at application time.
+      const isRevealed = app.identity_revealed === true
+      const profile = isRevealed ? profileMap.get(app.user_id) : undefined
+      const name = isRevealed && profile
         ? [profile.first_name, profile.last_name].filter(Boolean).join(' ') || app.anonymous_label
         : app.anonymous_label || 'Applicant'
 
@@ -87,9 +106,11 @@ export async function GET() {
         listing_title: listingTitle.get(app.listing_id) || 'Listing',
         status: app.status,
         fit_score: app.fit_score,
+        identity_revealed: isRevealed,
         partner_name: name,
-        partner_avatar: profile?.avatar_url || null,
-        partner_user_id: app.user_id,
+        // Only expose real avatar and UUID after formal accept
+        partner_avatar: isRevealed ? (profile?.avatar_url ?? null) : null,
+        partner_user_id: isRevealed ? app.user_id : null,
         last_message: latest
           ? { content: latest.content, created_at: latest.created_at }
           : null,
