@@ -36,6 +36,16 @@ const content = {
     noResults: 'No articles in this category yet.',
     posts: [
       {
+        slug: 'non-eu-study-visa-proof-netherlands',
+        title: 'Non-EU Visa Proof: Deposit or Bank Statement',
+        excerpt:
+          'IND says a school cannot force a visa deposit. Non-EU students can prove funds with a bank statement. Ask before you transfer the 2027 study norm.',
+        readTime: '8 min read',
+        date: '2026-12-30',
+        category: 'Integration',
+        icon: Users,
+      },
+      {
         slug: 'new-years-eve-student-house-netherlands',
         title: "New Year's Eve in a Dutch Student House",
         excerpt:
@@ -459,6 +469,16 @@ const content = {
     pageOf: (page: number, total: number) => `Pagina ${page} van ${total}`,
     noResults: 'Nog geen artikelen in deze categorie.',
     posts: [
+      {
+        slug: 'non-eu-study-visa-proof-netherlands',
+        title: 'Studievisum: borg of bankafschrift?',
+        excerpt:
+          'De IND zegt dat een school geen visumborg mag verplichten. Niet-EU-studenten mogen middelen aantonen met een bankafschrift. Vraag na voordat je de studienorm van 2027 overmaakt.',
+        readTime: '8 min lezen',
+        date: '2026-12-30',
+        category: 'Integration',
+        icon: Users,
+      },
       {
         slug: 'new-years-eve-student-house-netherlands',
         title: 'Oud en nieuw in het studentenhuis',

@@ -2,6 +2,25 @@
   "description": "Tracks primary source URLs and anchor stats used in blog posts to enforce citation rotation.",
   "entries": [
     {
+      "slug": "non-eu-study-visa-proof-netherlands",
+      "date": "2026-12-30",
+      "primarySourceUrls": [
+        "https://ind.nl/en/income-requirements-study",
+        "https://ind.nl/nl/nieuws/leges-en-normbedragen-2027-bekend",
+        "https://ind.nl/en/required-amounts-income-requirements",
+        "https://nltimes.nl/2026/12/23/many-dutch-universities-illegally-demand-deposits-eur13000-foreign-student-visas",
+        "https://www.iamexpat.nl/education/education-news/non-eu-students-unlawfully-made-pay-13k-visa-deposits-ind-says"
+      ],
+      "statsUsed": [
+        "Trouw/Asiel & Migrantenrecht via NL Times 23 Dec 2026: more than half of Dutch HE institutions refuse bank statements from non-EU students",
+        "IND via Trouw: a school may not pick one proof route or make it mandatory; must inform students of all options",
+        "IND 2026 study norm HBO/WO EUR 1,130.77/month (EUR 13,569.24/year); MBO EUR 928.58/month",
+        "IND 16 Dec 2026: 2027 study norm HBO/WO EUR 1,167.64/month; MBO EUR 958.85/month; 12 months HBO/WO EUR 14,011.68",
+        "NL Times: 129,764 international bachelor/master students; about 28% from outside the EU",
+        "Saxion case via Trouw: Indonesian student paid EUR 5,300 deposit"
+      ]
+    },
+    {
       "slug": "new-years-eve-student-house-netherlands",
       "date": "2026-12-10",
       "primarySourceUrls": [
